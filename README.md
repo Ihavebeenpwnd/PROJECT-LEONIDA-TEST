@@ -1,6 +1,6 @@
 # PROJECT-LEONIDA-TEST
 A git for my personal LEONIDA project. 
-(will contain its personal Mod manager aswell as a custom script hook and OpenVI (openiv for GTA6) This will more likely than not, NOT come out because i can't prove all of you own gta6!!! 
+(will contain its personal Mod manager aswell as a custom script hook and OpenVI (openiv for GTA6) This will NOT come out and is being developed solely by me to prep my mod manager for a future pc release 
 
 static recompilation: the Xbox Series executable is loaded, its machine code is analyzed, and equivalent C/C++ source is generated. This source is then rebuilt against Windows‑compatible libraries, replacing Xbox‑only system calls with “shims” that do the same work on PC 
 
