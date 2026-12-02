@@ -1,6 +1,6 @@
 # PROJECT-LEONIDA-TEST
 A git for my personal LEONIDA project. 
-
+(will contain its personal Mod manager aswell as a custom script hook and OpenVI (openiv)
 static recompilation: the Xbox Series executable is loaded, its machine code is analyzed, and equivalent C/C++ source is generated. This source is then rebuilt against Windows‑compatible libraries, replacing Xbox‑only system calls with “shims” that do the same work on PC 
 
 .
